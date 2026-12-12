@@ -116,6 +116,7 @@ var G={
  route:'<path d="M4 17h5a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/><circle cx="19" cy="17" r="2.2"/><path d="M17 5h4v4"/>',
  horn:'<path d="M4 10v4h3l7 4V6l-7 4zM17 9a4 4 0 0 1 0 6M19.5 7a7 7 0 0 1 0 10"/>',
  scroll:'<path d="M5 4h11a2 2 0 0 1 2 2v12a2 2 0 0 0 2 2H7a2 2 0 0 1-2-2z"/><path d="M8 8h7M8 12h7M8 16h4"/>',
+ pin:'<path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
  vault:'<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/>',
  sun:'<circle cx="11" cy="11" r="3.5"/><path d="M11 3.5v2M11 16.5v2M3.5 11h2M16.5 11h2M5.7 5.7l1.4 1.4M14.9 14.9l1.4 1.4M16.3 5.7l-1.4 1.4M7.1 14.9l-1.4 1.4"/><path d="M13 21h6a2.5 2.5 0 0 0 0-5 3.5 3.5 0 0 0-6.8-1"/>'};
 
@@ -143,11 +144,13 @@ var S=[
  {k:'nost', n:'Nostos',    g:'route',  ac:'#5ee0b0',u:'https://nostos.ovenytt.no',   open:1,
   d:'When the next train leaves Jåttåvågen, and whether you will make it.'},
  {k:'thes', n:'Thesauros', g:'vault',  ac:'#c9a227',u:'https://thesauros.ovenytt.no',open:1,
-  d:'A private warehouse at Sviland, laid out room by room in 3D before the fit-out begins.'}];
+  d:'A private warehouse at Sviland, laid out room by room in 3D before the fit-out begins.'},
+ {k:'odys', n:'Odysseia',  g:'pin',    ac:'#e8a87c',u:'https://odysseia.ovenytt.no', open:0,
+  d:'Every trip out of Rogaland, found from where the phone photos were taken, with a few words for each day.'}];
 
 var P={dream:[50,11],hades:[20,32],news:[36.5,34],wx:[63.5,33],pod:[80,31.5],
        cass:[21.5,54],paus:[79,55],
-       thes:[50,56],
+       thes:[50,56],odys:[70,66],
        them:[23,77],hand:[37.5,78.5],aria:[62.5,77.5],nost:[77.5,78]};
 var E=[['dream','hades'],['dream','pod'],
        ['hades','news'],['news','wx'],['wx','pod'],
@@ -155,7 +158,8 @@ var E=[['dream','hades'],['dream','pod'],
        ['pod','paus'],['paus','nost'],
        ['cass','thes'],['thes','paus'],['thes','hand'],
        ['news','hand'],['wx','aria'],
-       ['them','hand'],['hand','aria'],['aria','nost']];
+       ['them','hand'],['hand','aria'],['aria','nost'],
+       ['paus','odys'],['odys','aria']];
 
 var field=document.getElementById('field'),chart=document.getElementById('chart'),
     NS='http://www.w3.org/2000/svg',nodes={};
